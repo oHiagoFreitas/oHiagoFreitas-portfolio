@@ -1,0 +1,41 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #000000;
+            --bg-secondary: #0a0a0a;
+            --bg-card: #111111;
+            --text-primary: #00ff41;
+            --text-secondary: #00cc33;
+            --accent: #00ff41;
+            --accent-hover: #00cc33;
+            --border: #1a331a;
+            --success: #00ff41;
+            --glow: rgba(0, 255, 65, 0.4);
+        }
+
+        [data-theme="light"] {
+            --bg-primary: #ffffff;
+            --bg-secondary: #f9fafb;
+            --bg-card: #ffffff;
+            --text-primary: #18181b;
+            --text-secondary: #52525b;
+            --accent: #6366f1;
+            --accent-hover: #4f46e5;
+            --border: #e4e4e7;
+            --success: #10b981;
+            --glow: rgba(99, 102, 241, 0.15);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            overflow-x: hidden;
+        }
+
